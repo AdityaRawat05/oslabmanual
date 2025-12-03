@@ -16,7 +16,7 @@ st.set_page_config(layout="wide", page_title="Marithon - Voyage Simulation")
 # Hardcoded API key and route data for convenience
 # For a production application, it's a security best practice to manage API keys
 # as environment variables.
-OPENWEATHER_API_KEY = "0f292dd4f556d0ca5c8c2bbf5ce7c950"
+OPENWEATHER_API_KEY = ""
 
 ROUTE_DATA_1 = """latitude,longitude
 30.213982,32.557983
